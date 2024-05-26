@@ -1,0 +1,2 @@
+Welcome to the jamshaid wiki!
+ <p><b><U><I>Sample Company</I></U></b> was founded in 2010 with the vision of creating innovative solutions that meet the evolving needs of our customers. Over the years, we have grown from a small startup to a leading industry player, thanks to our commitment to excellence and customer satisfaction.</p>
